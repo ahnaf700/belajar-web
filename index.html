@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Website Pertamaku</title>
+    </head>
+    <body>
+        <h1>Selamat datang di perjalanan Fullstack saya!</h1>
+        <p>Hari ini tanggal <span id="tanggal"></span>, saya memulai perjalanan menjadi fullstack developer! </p>
+
+        <script>
+            document.getElementById('tanggal').textContent = new Date().toLocaleDateString('id-ID');
+        </script>
+    </body>
+</html>
