@@ -4,13 +4,104 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Website Pertamaku</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f0f8ff;
+                margin: 0;
+                padding: 20px;
+            }
+            h1 {
+                color: #2c3e50;
+                text-align: center;
+                border-bottom: 3px solid #3498db;
+                padding-bottom: 10px;
+            }
+             p {
+                color: #34495e;
+                line-height: 1.6;
+                font-size: 18px;
+            }
+            #tanggal {
+                color: #e74c3c;
+                font-weight: bold;
+                font-size: 20px;
+            }
+            .kotak-info {
+                background-color: white;
+                border: 2px solid #3498db;
+                border-radius: 15px;
+                padding: 15px;
+                margin: 20px 0;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            }
+            ul {
+                background-color: #89d7f4;
+                padding: 15px 30px;
+                border-radius: 5px;
+                border: 3px double #1462ff;
+            }
+            li {
+                margin: 8px 0;
+                color: #0a1520;
+            }
+            .tombol {
+                background-color: #3498db;
+                color: white;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 5px;
+                font-size: 16px;
+                cursor: pointer;
+                margin: 10px 5px;
+            }
+            .tombol:hover {
+                background-color: #2980b9;
+            }
+        </style>
     </head>
     <body>
-        <h1>Selamat datang di perjalanan Fullstack saya!</h1>
-        <p>Hari ini tanggal <span id="tanggal"></span>, saya memulai perjalanan menjadi fullstack developer! </p>
+        <h1>Website Pertamaku Dengan CSS</h1>
+        <div class="kotak-info">
+            <p>Hari ini tanggal <span id="tanggal"></span>, saya belajar <strong>CSS</strong> untuk pertama kalinya!</p>
+            <p>CSS membuat website menjadi lebih menarik dan profesional.</p>
+        </div>
+
+        <h2>Apa yang akan saya pelajari hari ini:</h2>
+        <ul>
+            <li>Warna dan Background</li>
+            <li>Font dan Text styling</li>
+            <li>Margin, Padding, dan Border</li>
+            <li>Class vs ID Selector</li>
+            <li>Box Model</li>
+        </ul>
+
+        <h2>Coba Tombol Interaktif</h2>
+        <button class="tombol" onclick="ubahWarna()">Ubah warna background</button>
+        <button class="tombol" onclick="resetWarna()">Reset warna</button>
+
+        <div class="kotak-info">
+            <h3>Progress Belajar:</h3>
+            <p>✅HTML DASAR<br>
+                📍<strong>Sedang Belajar: CSS</strong><br>
+                ⏳ Javascript lanjutan<br>
+                ⏳ Git dan Github<br>
+                ⏳ Project fullstack</p>
+        </div>
 
         <script>
             document.getElementById('tanggal').textContent = new Date().toLocaleDateString('id-ID');
+ 
+            function ubahWarna() {
+                const warna = ['#ffeaa7', '#a29bfe', '#fd79a8', '#55efc4', '#dfe6e9'];
+                const randomWarna = warna[Math.floor(Math.random() * warna.length)];
+                document.body.style.backgroundColor = randomWarna;
+                alert('Background berubah menjadi warna ' + randomWarna);
+            }
+            function resetWarna() {
+                document.body.style.backgroundColor = '#f0f8ff';
+                alert('Warna Background direset');
+            }
         </script>
     </body>
 </html>
